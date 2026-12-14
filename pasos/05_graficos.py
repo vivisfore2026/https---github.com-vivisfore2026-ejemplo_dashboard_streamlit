@@ -11,9 +11,11 @@ COLORES = {"OFICIAL": "#257de0", "NO OFICIAL": "#f47230"}          # los mismos 
 ETIQUETAS = {"punt_global": "Puntaje global", "jornada": "Jornada", "naturaleza": "Naturaleza",
              "zona": "Zona", "promedio": "Promedio global", "estudiantes": "Estudiantes"}
 
+
 @st.cache_data
 def cargar_datos():
     return pd.read_csv("datos/V2_saber11_cundinamarca_limpio.csv", index_col="estu_consecutivo")
+
 
 df = cargar_datos()
 st.title("Dashboard Saber 11 · Cundinamarca")

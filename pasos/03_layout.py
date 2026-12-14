@@ -6,9 +6,11 @@ import pandas as pd
 
 st.set_page_config(page_title="Saber 11", page_icon="📊", layout="wide")   # SIEMPRE va primero
 
+
 @st.cache_data
 def cargar_datos():
     return pd.read_csv("datos/V2_saber11_cundinamarca_limpio.csv", index_col="estu_consecutivo")
+
 
 df = cargar_datos()
 

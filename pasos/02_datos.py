@@ -5,11 +5,15 @@ import streamlit as st
 import pandas as pd
 
 st.title("Saber 11 · Cundinamarca 2022-2")
+
+
 # @st.cache_data guarda el resultado la primera vez.
 # Sin esto, el CSV se leería de nuevo CADA vez que el usuario toca algo en la página.
 @st.cache_data
 def cargar_datos():
     return pd.read_csv("datos/V2_saber11_cundinamarca_limpio.csv", index_col="estu_consecutivo")
+
+
 df = cargar_datos()
 
 # Métricas (KPI): un número grande con su etiqueta
